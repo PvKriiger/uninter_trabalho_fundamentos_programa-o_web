@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio pessoal</title>
+</head>
+<body>
+
+    <!-- Barra/menu de navegação fixa/o -->
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#secao_sobre">Sobre</a></li>
+            <li><a href="#secao_formacao">Formação</a></li>
+            <li><a href="#secao_portfolio">Portfólio</a></li>
+            <li><a href="#secao_contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- Introdução/home (nome, descrição básica, imagem) -->
+    <div class="introducao">
+        <section>
+            <h1 id="nome"> Olá, sou <span style="color: rgb(0, 162, 255);">Pedro von Kriiger</span></h1>
+            <h2 id="descricao">Estudante de tecnologia</h2>
+            <p>Graduando em Tecnologia em Análise e Desenvolvimento de Sistemas pelo Centro Universitário Internacional (UNINTER), <br>com experiência profissional nos setores público e privado. Interessado em atuar com TI em órgãos e entidades públicos, <br>sobretudo nas áreas de segurança da informação, auditoria e gestão.</p>
+        </section>
+    </div>
+    <aside>
+        <img id="imagem_home" src="images\img 01.png">
+    </aside>
+
+    <!-- Seção "Sobre mim" (bloco descritivo, hobbies) -->
+    <div id="secao_sobre">
+        <br>
+        <section>
+            <h1 id="sobre">Sobre mim</h1>
+            <p class="bloco_sobre">Nerd dos ecléticos, sempre tive interesses diversos, que pude explorar com profundidade a partir do universo ampliado que a internet oferece. Desde cedo, tive a oportunidade de operar desktops, o que expandiu o contato com um passatempo que me acompanha até hoje — o dos jogos digitais, principalmente de computador. Assim, a tecnologia sempre esteve próxima ao meu cotidiano, e mesmo antes de decidir por uma transição de carreira para a TI, ela já se encontrava firmemente dentro de meus interesses. A seguir, alguns de meus hobbies:</p>
+
+            <!-- Lista de hobbies -->
+            <div class="hobbies">
+                <ul class="lista_hobbies">
+                    <li>🎮 Jogos</li>
+                    <li>📚 Leitura e escrita</li>
+                    <li>🌎 Aprendizado de idiomas</li>
+                    <li>🎵 Música</li>
+                    <li>🖼️ Artes visuais</li>
+                    <li>✈️ Viagens</li>
+                </ul>
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Seção "Formação e experiências profissionais" -->
+    <div id="secao_formacao">
+        <br>
+        <section>
+            <h1 id="formacao">Formação e experiências profissionais</h1>
+
+            <ul class="lista_formacao">
+                <li>Graduação em Negociações Internacionais pelo CEFET/RJ</li>
+                <li>2021-2023: Gerente de projetos nas áreas de publicidade e marketing de grandes empresas, como Nestlé, Raízen e Unimed</li>
+                <li>2024: Analista de BI e chefe do setor de dados (Mídia, BI e CM) em uma agência de publicidade e marketing de renome no mercado</li>
+                <li>2025: Pós-Graduação em Gestão Pública, com atual atuação como analista de contratos de uma entidade federal</li>
+                <li>Fluente em Inglês, proficiente em Espanhol e Francês, e nível básico em Japonês</li>
+                <li>Cursos e aperfeiçoamentos em áreas diversas, incluindo lógica de programação e algoritmos, Python e SQL</li>
+            </ul>
+            
+        </section>
+    </div>
+
+    <!-- Seção "Portfólio: trabalhos principais" -->
+    <div id="secao_portfolio">
+        <br>
+        <section>
+            <h1 id="portfolio">Portfólio: trabalhos principais</h1>
+
+            <ul class="lista_portfolio">
+                <li><a href="https://pvkriiger.github.io/fds.uninter.trabalho/" target="_blank">Trabalho de Fundamentos de Desenvolvimento de Software (UNINTER)</a></li>
+                <li><a href="https://pvkriiger.github.io/uninter_site_Tecno_Logica/" target="_blank">Aula Prática 02 - TecnoLógica Completo (UNINTER)</a></li>
+            </ul>
+
+        </section>
+    </div>
+
+    <!-- Seção "Contato" (formulário) -->
+    <div id="secao_contato">
+        <br>
+        <section>
+            <h1 id="contato">Contato</h1>
+
+            <form>
+                <div id="formulario">
+                    <label for="nome_completo">Seu nome completo</label>
+                    <input type="text" id="nome_completo" name="nome_completo" placeholder="Digite seu nome completo...">
+                    <br>
+
+                    <label for="email">Seu email</label>
+                    <input type="text" id="email" name="email" placeholder="Digite seu email...">
+                    <br>
+
+                    <label for="assunto">Assunto</label>
+                    <textarea id="assunto" name="assunto" placeholder="Escreva sobre o que deseja falar..." style="height: 200px; resize: none;"></textarea>
+                    <br>
+
+                    <input type="submit" value="Enviar">
+                </div>
+            </form>
+
+        </section>
+    </div>
+
+    <!-- Rodapé fixo (footer) -->
+    <footer>
+        <p>&copy; 2025 Pedro von Kriiger | Todos os direitos reservados | Desenvolvido com fins pedagógicos</p>
+    </footer>
+
+</body>
+</html>
